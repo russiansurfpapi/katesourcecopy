@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% if page.nb_url %}
+<p style="text-align:right">
+    <a download href="{{ page.nb_url }}" title="Download Notebook" class="md-button">
+        <span class="twemoji">{% include ".icons/material/download.svg" %}</span> Download Notebook <small>(Or right
+            click to "save as" if it doesn't download)</small>
+    </a>
+</p>
+{% endif %}
+
+{{ super() }}
+{% endblock content %}
